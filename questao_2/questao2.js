@@ -1,8 +1,12 @@
-document.getElementById("remover").addEventListener("click", function () {
-    const lista = document.getElementById("lista");
-    const ultimoItem = lista.lastElementChild; 
+const lista = document.getElementById('lista');
+const botaoRemover = document.getElementById('remover');
 
-    if (ultimoItem) { 
+botaoRemover.addEventListener('click', function () {
+
+    const ultimoItem = lista.lastElementChild;
+
+    if (ultimoItem) {
         lista.removeChild(ultimoItem);
     }
 });
+

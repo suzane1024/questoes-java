@@ -1,10 +1,14 @@
-let contador = 1;
+const lista = document.getElementById('lista');
+const botaoAdicionar = document.getElementById('adicionar');
 
-document.getElementById("botao").addEventListener("click", function () {
-    contador++;  
+botaoAdicionar.addEventListener('click', function () {
 
-    let novoItem = document.createElement("li");
-    novoItem.textContent = "Item " + contador;
+    const quantidadeItens = lista.children.length;
+    const novoNumero = quantidadeItens + 1;
 
-    document.getElementById("lista").appendChild(novoItem);
+    const novoItem = document.createElement('li');
+
+    novoItem.textContent = `Item ${novoNumero}`;
+
+    lista.appendChild(novoItem);
 });
